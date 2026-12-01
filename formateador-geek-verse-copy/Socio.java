@@ -20,8 +20,10 @@ public class Socio{
         
         if (nombreSocio == null){
             nombre = "Anónimo";
+            System.out.println("Error, debe añadir un nombre");
         }else if(nombreSocio.isBlank()){
             nombre = "Anónimo";
+            System.out.println(nombre);
         }else{
             nombre = nombreSocio;
         }
@@ -58,8 +60,10 @@ public class Socio{
     public void setNombre(String nombreSocio){
         if (nombreSocio == null){
             nombre = "Anónimo";
+            System.out.println(nombre);
         }else if (nombreSocio.isBlank()){
             nombre = "Anónimo";
+            System.out.println("Error, debe añadir un nombre");
         }else{
             nombre = nombreSocio;
         }
