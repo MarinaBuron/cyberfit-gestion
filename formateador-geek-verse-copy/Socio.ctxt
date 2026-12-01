@@ -1,4 +1,19 @@
 #BlueJ class context
 comment0.target=Socio
 comment0.text=\r\n\ Describe\ la\ clase\ socio\ con\ sus\ atributos,\ dentro\ del\ proyecto\ cyberfit-gestion\r\n\ \r\n\ @author\ Marina\ \r\n\ @version\ 1.0\r\n
-numComments=1
+comment1.params=idSocio\ nombreSocio
+comment1.target=Socio(int,\ java.lang.String)
+comment1.text=\r\n\ Constructor\ para\ la\ clase\ Socio\r\n\ @param\ idSocio\ indica\ el\ id\ del\ socio\r\n\ @param\ nombreSocio\ indica\ el\ nombre\ del\ socio\r\n
+comment2.params=
+comment2.target=int\ getId()
+comment2.text=\r\n\ M\u00E9todo\ getter\ de\ id\ del\ socio\r\n
+comment3.params=
+comment3.target=java.lang.String\ getNombre()
+comment3.text=\r\n\ M\u00E9todo\ getter\ del\ nombre\ del\ socio\r\n
+comment4.params=idSocio
+comment4.target=void\ setId(int)
+comment4.text=\r\n\ M\u00E9todo\ setter\ del\ id\ del\ socio\r\n\ @param\ idSocio\ indica\ el\ id\ que\ el\ usuario\ indica\ al\ ser\ pedido\r\n
+comment5.params=nombreSocio
+comment5.target=void\ setNombre(java.lang.String)
+comment5.text=\r\n\ M\u00E9todo\ setter\ del\ nombre\ del\ socio\r\n\ @param\ nombreSocio\ indica\ el\ nombre\ que\ el\ usuario\ indica\ al\ ser\ pedido\r\n
+numComments=6
