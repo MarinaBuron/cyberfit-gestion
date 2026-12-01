@@ -29,6 +29,7 @@ public class Socio{
     
     /**
      * Método getter de id del socio
+     * @return id del socio
      */
     public int getId(){
         return id;
@@ -36,6 +37,7 @@ public class Socio{
     
     /**
      * Método getter del nombre del socio
+     * @return nombre del socio
      */
     public String getNombre(){
         return nombre;
