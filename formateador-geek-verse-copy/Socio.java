@@ -14,6 +14,7 @@ public class Socio{
      * Constructor para la clase Socio
      * @param idSocio indica el id del socio
      * @param nombreSocio indica el nombre del socio
+     * @param fichaSocio indica la ficha del socio
      */
     public Socio (int idSocio, String nombreSocio){
         id = idSocio;
@@ -27,6 +28,7 @@ public class Socio{
         }else{
             nombre = nombreSocio;
         }
+        
     }
     
     /**
@@ -67,5 +69,13 @@ public class Socio{
         }else{
             nombre = nombreSocio;
         }
+    }
+    
+    /**
+     * Método getter para obtener la ficha del socio
+     * @return la ficha del socio con su id y su nombre
+     */
+    public String obtenerFicha(){
+        return "Socio #" + id + ": " + nombre;
     }
 }
